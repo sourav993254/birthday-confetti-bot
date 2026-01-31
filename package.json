@@ -1,0 +1,39 @@
+{
+  "name": "birthday-confetti-bot",
+  "version": "2.0.0",
+  "description": "A production-ready Discord bot for managing and celebrating member birthdays with timezone support",
+  "main": "Birthday Confetti.js",
+  "scripts": {
+    "start": "node \"Birthday Confetti.js\"",
+    "dev": "node \"Birthday Confetti.js\"",
+    "pm2:start": "pm2 start \"Birthday Confetti.js\" --name birthday-bot",
+    "pm2:stop": "pm2 stop birthday-bot",
+    "pm2:restart": "pm2 restart birthday-bot",
+    "pm2:logs": "pm2 logs birthday-bot"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sourav993254/birthday-confetti-bot.git"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "birthday",
+    "timezone",
+    "automation",
+    "discord.js"
+  ],
+  "author": "sourav993254",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sourav993254/birthday-confetti-bot/issues"
+  },
+  "homepage": "https://github.com/sourav993254/birthday-confetti-bot#readme",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
